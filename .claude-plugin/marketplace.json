@@ -1,0 +1,11 @@
+{
+  "name": "wezar-skills",
+  "owner": { "name": "wezarXmen6ar" },
+  "plugins": [
+    {
+      "name": "design-decision",
+      "source": "./plugins/design-decision",
+      "description": "Explain one design question in plain language: how it works today vs the recommended design, each with a diagram."
+    }
+  ]
+}
