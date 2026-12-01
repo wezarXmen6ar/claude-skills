@@ -11,6 +11,8 @@ The user gives you one design question, usually a numbered question from a grill
 
 Find the facts yourself; never ask the user for them. Use the conversation (including anything the user has since added to the question), the issue, the domain glossary, the ADRs, the features doc and the code to understand exactly how the app behaves today and what the recommendation changes. The code is only your source: none of it reaches the answer.
 
+**Confirm every Today box in the code before drawing it.** Earlier findings in the conversation, the issue, docs and ADRs tell you where to look, but they are not proof: open the code (or have a sub-agent read it) and check that each box and arrow in the Today diagram, and each line of "What you see", is what the code actually does now. If the code disagrees with the issue or the docs, draw what the code does and say so in "The problem" in one plain line. If something truly can't be confirmed in the code (it depends on a person's habit, or the code can't be found), still draw it but end its box label with "(unconfirmed)" and use the `classDef unconfirmed fill:#F1EFE8,stroke:#888780,stroke-dasharray:4 3` style. The Recommended diagram is the proposed design, so it needs no code check.
+
 ## Hard rules for the answer
 
 - **No technical words.** No code, file names, line numbers, function or variable names, module, view, core, markup, attribute, CSS, test, seam, interface, ADR numbers. Say what the person sees and does: "the slide", "while editing", "while presenting", "the list you pick from".
